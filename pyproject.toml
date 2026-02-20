@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-ai-project"
+version = "0.1.0"
+description = "A simple AI-powered command-line tool"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+my-ai-project = "my_ai_project.cli:main"
+yt-intel-cli = "yt_intel_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["my_ai_project*", "yt_intel_cli*"]
